@@ -1,0 +1,6 @@
+{
+  "name": "Student Finance",
+  "description": "Student Finance & Time Manager: Personal finance, budgeting, and daily/weekly schedule management for university students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
